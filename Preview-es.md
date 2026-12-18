@@ -1,6 +1,6 @@
-# FJConcilIA 5.0 Preview 7 · Windows x64
+# FJConcilIA 5.1 RC1 · Windows x64
 
-1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.0.6 actualiza las vistas previas anteriores y convive con 4.1.2.
+1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.1.0 actualiza las vistas previas anteriores y convive con 4.1.2.
 2. Descarga un solo paquete desde [Descargas](https://flackbull.github.io/FJConcilIA-Descargas/). Verifica su SHA-256. Los paquetes no tienen firma digital. Si Windows bloquea la ejecución, mantén las protecciones.
 3. Elige español o inglés en el EXE o MSI. Para uso portátil, extrae todo el ZIP en una carpeta privada nueva y abre FJConcilIA.exe.
 4. Crea un usuario local y selecciona empresa, cuenta y período. Importa el Mayor y las cartolas del Banco en CLP. Comprueba fechas, columnas y signos antes de conciliar.
@@ -9,6 +9,12 @@
 7. Cierra la aplicación y desinstala desde Configuración → Aplicaciones de Windows. El perfil instalado se conserva. Para la edición portátil, respalda Datos antes de eliminar la carpeta.
 
 [Seguridad y privacidad](SECURITY.md)
+
+## Controles de auditoría en 5.1 RC1
+
+- Al detectar columnas, el importador prioriza Folio, Docto. o Documento y reconoce Referencia u Operación. Solo usa Comprobante si no existe ninguno de esos identificadores. Verifica la selección antes de importar.
+- Para agrupar de dos a cinco movimientos, cada parte debe estar a un máximo de dos días del movimiento objetivo y compartir al menos una palabra significativa con su glosa. La suma debe ser exacta y los signos deben coincidir. La tolerancia general de ±15 días no amplía este límite. Las palabras genéricas o las cifras por sí solas no bastan.
+- Actualizar no cambia los períodos guardados. Si se usó Comprobante en lugar de Docto., respalda la cuenta y prueba los originales en una conciliación nueva. Para revisar agrupaciones anteriores, comprueba primero los identificadores. Cambiar la tolerancia y guardar recalcula los cruces automáticos y conserva los manuales.
 
 ## Recuperar glosas bancarias
 
