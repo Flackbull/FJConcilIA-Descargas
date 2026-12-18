@@ -2,12 +2,13 @@
 
 [Descargas y manuales](https://flackbull.github.io/FJConcilIA-Descargas/) · [English](https://flackbull.github.io/FJConcilIA-Descargas/en.html)
 
-Compara un libro mayor y cartolas bancarias en pesos chilenos sin conexión. Revisa las diferencias antes de realizar ajustes.
+Compara un libro mayor y cartolas bancarias sin conexión (CLP, USD y EUR en RC3). Revisa las diferencias antes de realizar ajustes.
 
 | Edición | Paquetes | Manual |
 |---|---|---|
 | [4.1.2 estable](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v4.1.2) | MSI y ZIP | [Español](Manual-es.txt) · [English](Manual-en.md) |
-| [5.2 RC2](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.2.1-rc.2) | EXE, MSI y ZIP | [Español](Preview-es.md) · [English](Preview-en.md) |
+| [5.2 RC3](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.2.2-rc.3) | EXE, MSI y ZIP | [Español](Preview-es.md) · [English](Preview-en.md) |
+| [5.2 RC2](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.2.1-rc.2) | EXE, MSI y ZIP | [Español](https://github.com/Flackbull/FJConcilIA-Descargas/blob/7b8d413/Preview-es.md) · [English](https://github.com/Flackbull/FJConcilIA-Descargas/blob/7b8d413/Preview-en.md) |
 | [5.2 RC1](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.2.0-rc.1) | EXE, MSI y ZIP | [Español](https://github.com/Flackbull/FJConcilIA-Descargas/blob/f705018/Preview-es.md) · [English](https://github.com/Flackbull/FJConcilIA-Descargas/blob/f705018/Preview-en.md) |
 | [5.1 RC1](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.1.0-rc.1) | EXE, MSI y ZIP | [Español](https://github.com/Flackbull/FJConcilIA-Descargas/blob/5c34fb5/Preview-es.md) · [English](https://github.com/Flackbull/FJConcilIA-Descargas/blob/5c34fb5/Preview-en.md) |
 

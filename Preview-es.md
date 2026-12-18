@@ -1,22 +1,30 @@
-# FJConcilIA 5.2 RC2 · Windows x64
+# FJConcilIA 5.2 RC3 · Windows x64
 
-1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.2.1 actualiza las vistas previas anteriores y convive con 4.1.2.
+1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.2.2 actualiza las vistas previas anteriores y convive con 4.1.2.
 2. Descarga un solo paquete desde [Descargas](https://flackbull.github.io/FJConcilIA-Descargas/). Verifica su SHA-256. Los paquetes no tienen firma digital. Si Windows bloquea la ejecución, mantén las protecciones.
 3. Elige español o inglés en el EXE o MSI. Para uso portátil, extrae todo el ZIP en una carpeta privada nueva y abre FJConcilIA.exe.
-4. Crea un usuario local y selecciona empresa, cuenta y período. Importa el Mayor y las cartolas del Banco en CLP. Comprueba fechas, columnas y signos antes de conciliar.
+4. Crea un usuario local y selecciona empresa, cuenta y período. Importa el Mayor y las cartolas del Banco en la misma moneda. Comprueba fechas, columnas y signos antes de conciliar.
 5. Ajusta la tolerancia de días. Los documentos coincidentes pueden cruzarse hasta con diez días de diferencia. Los duplicados se ordenan por similitud y, en empate, por fila. Las agrupaciones buscan de dos a cinco movimientos en ambos sentidos dentro de dos días.
 6. Revisa los grupos, especialmente los empates, los pendientes y las cuentas propuestas antes de registrar ajustes. Exporta el informe y guarda un respaldo independiente. Un informe no permite restaurar el perfil.
 7. Cierra la aplicación y desinstala desde Configuración → Aplicaciones de Windows. El perfil instalado se conserva. Para la edición portátil, respalda Datos antes de eliminar la carpeta.
 
 [Seguridad y privacidad](SECURITY.md)
 
+## Moneda e idioma del informe
+
+- En **Configuración** elige la moneda predeterminada. En **Nueva conciliación** puedes cambiarla. La vista previa examina una muestra. La validación completa considera los archivos de ambos lados.
+- Usa una sola moneda por conciliación. La aplicación no convierte divisas. Si un solo origen identifica la moneda, comprueba que los demás estén expresados en esa misma unidad. Cuando no existe una indicación inequívoca, la opción automática usa CLP. El símbolo $ por sí solo no identifica USD. Selecciona USD o EUR manualmente si corresponde.
+- CLP se registra en pesos enteros. USD y EUR admiten centavos, por ejemplo 1,234.56 o 1.234,56. Para evitar ambigüedades escribe 1234 o 1234,00 en lugar de 1.234. No combines monedas.
+- Selecciona **Idioma del informe** al exportar. Elige el idioma de instalación, Español o English. En la edición portable se propone el idioma guardado de la aplicación. Las glosas y los nombres ingresados se conservan. Excel muestra los separadores según la configuración regional.
+- Guarda un respaldo independiente antes de actualizar. RC3 abre perfiles anteriores en pesos. Un perfil guardado con conciliaciones en USD o EUR requiere RC3 o posterior con soporte multimoneda. Para volver a RC2 utiliza tu respaldo anterior y conserva por separado los nuevos datos.
+
 ## Identificación bancaria y contable
 
-En **Nueva conciliación** o **Editar**, elige una empresa del historial o escribe su nombre. Selecciona la cuenta frecuente si hay varias. Completa el banco, tipo y número de cuenta. El RUT es opcional y se comprueba su dígito verificador. Elige la cuenta del plan o escribe juntos el código y nombre ERP. La moneda es CLP. Cada período mantiene sus datos. Las conciliaciones anteriores conservan la referencia histórica. Para añadir la nueva información, edita el período sin reemplazar los movimientos ni cambiar la tolerancia.
+En **Nueva conciliación** o **Editar**, elige una empresa del historial o escribe su nombre. Selecciona la cuenta frecuente si hay varias. Completa el banco, tipo y número de cuenta. El RUT es opcional y se comprueba su dígito verificador. Elige la cuenta del plan o escribe juntos el código y nombre ERP. Cada período mantiene sus datos. Las conciliaciones anteriores conservan la referencia histórica. Para añadir la nueva información, edita el período sin reemplazar los movimientos ni cambiar la tolerancia.
 
 ## Informe ejecutivo
 
-1. Selecciona **Exportar Informe Ejecutivo (Excel / PDF)** y elige el formato. Excel contiene el resumen con fórmulas y el detalle filtrable. PDF se genera sin tener Excel instalado. Ambos incluyen todos los movimientos en español y separan visualmente el monto del asiento.
+1. Selecciona **Exportar Informe Ejecutivo (Excel / PDF)** y elige el formato. Excel contiene el resumen con fórmulas y el detalle filtrable. PDF se genera sin tener Excel instalado. Ambos incluyen todos los movimientos en el idioma seleccionado y separan visualmente el monto del asiento.
 2. Revisa los tres anexos y la diferencia A − B. Se usan movimientos netos sin saldo inicial. El porcentaje incluye movimientos individuales de ambos orígenes en grupos automáticos o manuales. Una diferencia cero puede coexistir con partidas pendientes.
 3. El número bancario queda oculto salvo los últimos cuatro dígitos de números largos. Para incluirlo completo, desactiva la opción en el período antes de exportar. Revisa por separado las glosas y demás textos libres, que podrían contener información sensible.
 4. Activa la protección para crear un archivo .fjreport. Para obtener los archivos abiertos confirma la exportación sin cifrar. **Exportar** conserva el CSV técnico y los demás formatos.
@@ -26,10 +34,10 @@ En **Nueva conciliación** o **Editar**, elige una empresa del historial o escri
 1. Selecciona **Crear usuario**, escribe el nombre y repite la contraseña. Conserva la clave de recuperación en un lugar seguro. Tras el aviso de creación, vuelve a **Iniciar sesión**.
 2. Arrastra el separador entre el Mayor y el Banco. Usa **A−** o **A+** en cada panel. En **Configuración** puedes desactivar **Mostrar ayudas al pasar el mouse** y administrar el plan de 291 cuentas. Antes de editar o eliminar cuentas, guarda un respaldo y revisa los asientos pendientes.
 3. Importa CSV en UTF-8 o Windows-1252, con punto y coma o coma. Si la coma separa columnas, encierra los valores decimales entre comillas. En Excel también se admite **Detalle Transacción**. Se ignora la hora de fechas como 01-03-2027 09:15:00 o 2027-03-01T14:20:00.
-4. Prefiere Debe/Haber o Abonos/Cargos cuando estén ambas columnas. En Haber y Cargos, 450.000 y (450.000) son salidas. En Monto ($), 890.000- equivale a −890.000 y $ 1.250.000 a un abono. Se admite ,00. Corrige en el origen las fracciones de peso que se indiquen en pantalla. El programa no redondea.
+4. En CLP, prefiere Debe/Haber o Abonos/Cargos cuando estén ambas columnas. En Haber y Cargos, 450.000 y (450.000) son salidas. En Monto ($), 890.000- equivale a −890.000 y $ 1.250.000 a un abono. Se admite ,00. Corrige en el origen las fracciones de peso que se indiquen en pantalla. El programa no redondea.
 5. A más de dos días, el cruce individual por monto exige documento, RUT o palabra significativa coincidente. Revisa las coincidencias antes de aprobar ajustes, especialmente cuando varios clientes comparten nombres similares.
 
-## Controles de auditoría en 5.2 RC2
+## Controles de auditoría en 5.2 RC3
 
 - Al detectar columnas, el importador prioriza Folio, Docto. o Documento y reconoce Referencia u Operación. Solo usa Comprobante si no existe ninguno de esos identificadores. Verifica la selección antes de importar.
 - Para agrupar de dos a cinco movimientos, cada parte debe estar a un máximo de dos días del movimiento objetivo y compartir al menos una palabra significativa con su glosa. La suma debe ser exacta y los signos deben coincidir. La tolerancia general de ±15 días no amplía este límite. Las palabras genéricas o las cifras por sí solas no bastan.
