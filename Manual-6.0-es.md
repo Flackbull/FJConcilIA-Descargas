@@ -1,0 +1,68 @@
+# FJConcilIA 6.0 · Windows x64
+
+1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 6.0.0 actualiza las vistas previas anteriores y convive con 4.1.2.
+2. Descarga un solo paquete desde [Descargas](https://flackbull.github.io/FJConcilIA-Descargas/). Verifica su SHA-256. Los paquetes no tienen firma digital. Si Windows bloquea la ejecución, mantén las protecciones.
+3. Elige español o inglés en el EXE o MSI. Para uso portátil, extrae todo el ZIP en una carpeta privada nueva y abre FJConcilIA.exe.
+4. Crea un usuario local y selecciona empresa, cuenta y período. Importa el Mayor y las cartolas del Banco en la misma moneda. Comprueba fechas, columnas y signos antes de conciliar.
+5. Ajusta los días de tolerancia. Los documentos coincidentes admiten diez días y los cheques identificados por número no tienen límite de días. Revisa números reutilizados.
+6. Revisa los grupos, especialmente los empates, los pendientes y las cuentas propuestas antes de registrar ajustes. Exporta el informe y guarda un respaldo independiente. Un informe no permite restaurar el perfil.
+7. Cierra la aplicación y desinstala desde Configuración → Aplicaciones de Windows. El perfil instalado se conserva. Para la edición portátil, respalda Datos antes de eliminar la carpeta.
+
+[Seguridad y privacidad](SECURITY.md)
+
+## Moneda e idioma del informe
+
+- En **Configuración** elige la moneda predeterminada. En **Nueva conciliación** puedes cambiarla. La vista previa examina una muestra. La validación completa considera los archivos de ambos lados.
+- Usa una sola moneda por conciliación. La aplicación no convierte divisas. Si un solo origen identifica la moneda, comprueba que los demás estén expresados en esa misma unidad. Cuando no existe una indicación inequívoca, la opción automática usa CLP. El símbolo $ por sí solo no identifica USD. Selecciona USD o EUR manualmente si corresponde.
+- CLP se registra en pesos enteros. USD y EUR admiten centavos, por ejemplo 1,234.56 o 1.234,56. Para evitar ambigüedades escribe 1234 o 1234,00 en lugar de 1.234. No combines monedas.
+- Selecciona **Idioma del informe** al exportar. Elige el idioma de instalación, Español o English. En la edición portable se propone el idioma guardado de la aplicación. Las glosas y los nombres ingresados se conservan. Excel muestra los separadores según la configuración regional.
+- Para volver a una versión anterior, restaura la copia previa. Los perfiles antiguos sin apertura requieren confirmación manual.
+
+## Identificación bancaria y contable
+
+En **Nueva conciliación** o **Editar**, elige una empresa del historial o escribe su nombre. Selecciona la cuenta frecuente si hay varias. Completa el banco, tipo y número de cuenta. El RUT es opcional y se comprueba su dígito verificador. Elige la cuenta del plan o escribe juntos el código y nombre ERP. Cada período mantiene sus datos. Las conciliaciones anteriores conservan la referencia histórica. Para añadir la nueva información, edita el período sin reemplazar los movimientos ni cambiar la tolerancia.
+
+## Informe ejecutivo
+
+1. Selecciona **Exportar Informe Ejecutivo (Excel / PDF)** y elige el formato. Excel contiene el resumen con fórmulas y el detalle filtrable. PDF se genera sin tener Excel instalado. Ambos incluyen todos los movimientos en el idioma seleccionado y separan visualmente el monto del asiento.
+2. Revisa los tres anexos y la diferencia A − B. Cada saldo final incluye apertura y movimientos netos. El porcentaje incluye los movimientos neteados. Una diferencia cero puede coexistir con pendientes.
+3. El número bancario queda oculto salvo los últimos cuatro dígitos de números largos. Para incluirlo completo, desactiva la opción en el período antes de exportar. Revisa por separado las glosas y demás textos libres, que podrían contener información sensible.
+4. Activa la protección para crear un archivo .fjreport. Para obtener los archivos abiertos confirma la exportación sin cifrar. **Exportar** conserva el CSV técnico y los demás formatos.
+
+## Primer uso de 6.0
+
+1. Selecciona **Crear usuario**, escribe el nombre y repite la contraseña. Conserva la clave de recuperación en un lugar seguro. Tras el aviso de creación, vuelve a **Iniciar sesión**.
+2. Arrastra el separador entre el Mayor y el Banco. Usa **A−** o **A+** en cada panel. En **Configuración** puedes desactivar **Mostrar ayudas al pasar el mouse** y administrar el plan de 291 cuentas. Antes de editar o eliminar cuentas, guarda un respaldo y revisa los asientos pendientes.
+3. Importa CSV en UTF-8 o Windows-1252, con punto y coma o coma. Si la coma separa columnas, encierra los valores decimales entre comillas. En Excel también se admite **Detalle Transacción**. Se ignora la hora de fechas como 01-03-2027 09:15:00 o 2027-03-01T14:20:00.
+4. En CLP, prefiere Debe/Haber o Abonos/Cargos cuando estén ambas columnas. En Haber y Cargos, 450.000 y (450.000) son salidas. En Monto ($), 890.000- equivale a −890.000 y $ 1.250.000 a un abono. Se admite ,00. Corrige en el origen las fracciones de peso que se indiquen en pantalla. El programa no redondea.
+5. A más de dos días, el cruce individual por monto exige documento, RUT o palabra significativa coincidente. Revisa las coincidencias antes de aprobar ajustes, especialmente cuando varios clientes comparten nombres similares.
+
+## Controles de auditoría en 6.0
+
+- Ordena las cartolas desde la más antigua. Se toma la apertura del primer archivo por origen. Confirma los saldos en la cabecera. Si falta uno, se usa cero con advertencia.
+- Las copias exactas se mantienen en los totales, sin proponer un asiento. Las anulaciones neteadas quedan en Grupos y fuera de los anexos. Revisa manualmente las posibles diferencias inferiores al 5 %. Las búsquedas combinatorias que exceden el límite de trabajo quedan pendientes.
+- Al detectar columnas, el importador prioriza Folio, Docto. o Documento y reconoce Referencia u Operación. Solo usa Comprobante si no existe ninguno de esos identificadores. Verifica la selección antes de importar.
+- Para agrupar de dos a doce movimientos, cada parte debe estar a un máximo de dos días del movimiento objetivo y compartir al menos una palabra significativa con su glosa. La suma debe ser exacta y los signos deben coincidir. La tolerancia general de ±15 días no amplía este límite. Las palabras genéricas o las cifras por sí solas no bastan.
+- Actualizar no cambia los períodos guardados. Si se usó Comprobante en lugar de Docto., respalda la cuenta y prueba los originales en una conciliación nueva. Para revisar agrupaciones anteriores, comprueba primero los identificadores. Cambiar la tolerancia y guardar recalcula los cruces automáticos y conserva los manuales.
+
+## Recuperar glosas bancarias
+
+El importador asigna «Descripción Movimiento» a **Glosa** en Excel y CSV. Reconoce variantes con o sin tildes, espacios y mayúsculas al comparar encabezados de varias cartolas con el mismo orden de columnas. Conserva el texto original de los movimientos, incluidos acentos y ñ.
+
+1. Respalda la cuenta y abre la conciliación guardada. En **Editar**, elige **Reimportar cartolas · Recuperar glosas vacías**.
+2. Selecciona las cartolas originales sin cambiar sus nombres, hoja ni orden de filas. Verifica la columna **Glosa** y pulsa **Revisar glosas**.
+3. Revisa el conteo y la muestra. Si coinciden con la cartola, pulsa **Completar glosas**. Puedes cancelar sin guardar.
+
+Solo se completan glosas bancarias vacías que coincidan por archivo, fila, fecha, importe con signo e identificadores disponibles. Se conservan los cruces automáticos y manuales, los pendientes, los ajustes y las glosas existentes. Las filas ambiguas quedan sin cambios. **Reemplazar movimientos y cruces del período** es una acción distinta que sustituye la conciliación.
+
+### Saldos y totales
+
+Al importar Excel y CSV se conservan movimientos como «PAGO TOTAL FACTURA» y «Abono saldo anterior». Las etiquetas de resumen como «TOTAL GENERAL» y «SALDO ANTERIOR ACUMULADO» siguen fuera de la conciliación.
+
+**Si usaste Preview 4**, guarda un respaldo y vuelve a importar los archivos originales en una conciliación nueva. La actualización no recupera automáticamente las filas omitidas. Compara los movimientos y los importes de cada lado con los originales antes de aprobar ajustes.
+
+## Sesión y configuración
+
+- En el inicio de sesión, **Recordar contraseña** guarda el acceso protegido por el perfil de Windows al autenticarte. Cualquier persona con acceso a esa sesión de Windows podría entrar. Para retirarla, desmarca la casilla e inicia sesión correctamente. El bloqueo por inactividad exige escribir la contraseña.
+- **Otra ventana** abre una vista vacía para iniciar otra conciliación. Las ventanas comparten la cuenta y su historial. Cerrar sesión afecta a todas.
+- En **Configuración** puedes cambiar la contraseña o elegir **Automático**, **Día** o **Noche**. Automático sigue el tema de Windows. **Borrar datos** conserva las opciones de eliminación y el registro de actividad.
