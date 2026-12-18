@@ -1,0 +1,107 @@
+﻿FJConcilIA 4.1  /  Windows x64  /  Guía de inicio
+
+ELEGIR UNA EDICIÓN
+• Instalada. Abre FJConcilIA-4.1-Windows-x64.msi. En la primera pantalla
+  elige Español o English. El asistente continúa en el idioma elegido y lo usa
+  para iniciar la aplicación. Si necesitas cambiarlo antes de instalar,
+  pulsa Atrás o Back. Los avisos propios de Windows usan el idioma del sistema.
+  Se instala para el usuario actual en %LOCALAPPDATA%\Programs\FJConcilIA.
+  Ábrelo desde Inicio. Para desinstalar, usa Configuración > Aplicaciones.
+  Los datos permanecen en %LOCALAPPDATA%\FJConcilIA\Datos.
+• Portátil. Extrae el ZIP completo en una carpeta privada y con permiso de
+  escritura. Abre FJConcilIA.exe. Conserva PORTABLE, las DLL y las subcarpetas.
+  El perfil y las copias automáticas se guardan en Datos junto al ejecutable.
+  No abras el EXE dentro del ZIP. Cierra la aplicación antes de extraer el USB.
+  Guarda un respaldo fuera del dispositivo. Usa una carpeta nueva para cada
+  actualización y restaura un respaldo. No compartas una carpeta portátil usada.
+• Las ediciones son independientes. Para trasladar tus conciliaciones entre
+  ellas usa Respaldar y después Restaurar copia con usuario nuevo.
+• Interfaz español e inglés. C# y WPF con .NET incluido. No se necesita Python,
+  SQL, navegador, Office, conexión ni cuenta en línea. Windows puede realizar
+  sus propias comprobaciones de seguridad. La aplicación no busca actualizaciones.
+• Los archivos no tienen firma pública del editor. Si Windows bloquea el inicio,
+  mantén activadas sus protecciones. Comprueba el origen antes de ejecutar.
+  El SHA-256 sirve para comparar los archivos. No acredita la identidad del autor.
+
+CAMBIAR EL IDIOMA SIN CERRAR SESIÓN  /  SWITCH LANGUAGE WHILE SIGNED IN
+Usa el selector Español / English de la barra superior de la ventana principal,
+junto a Respaldar. El cambio es inmediato y conserva la cuenta, la conciliación,
+las selecciones y la pestaña activa. Si tienes un diálogo abierto, termina o
+cancela esa operación para volver al panel. Las descripciones importadas y los
+nombres que escribiste no se traducen. La preferencia se conserva al salir.
+La edición instalada guarda la preferencia para tu usuario de Windows. La
+edición portátil la guarda en su propia carpeta Datos.
+
+Use the Español / English selector next to Back up on the main toolbar.
+You stay signed in, with your current reconciliation, tab and selections.
+The app remembers your preference. The portable edition stores it separately.
+
+PRIMER INICIO Y MIGRACIÓN
+1. Desde la versión 4.0, respalda tus cuentas y cierra el programa antes de
+   actualizar. Se conserva la ubicación de los datos. Si usas la edición 3, abre esa versión y respalda cada cuenta
+   en un .caja. Cierra todas las ventanas de versiones anteriores.
+2. Introduce usuario y una contraseña exclusiva de al menos 14 caracteres.
+   Pulsa Crear usuario. Para importar .caja (v1 a v3) o .fj4 (v4), selecciona
+   Restaurar copia con usuario nuevo, confirma la nueva contraseña y proporciona
+   la contraseña del respaldo original. El archivo de origen no se modifica.
+3. Guarda la clave de recuperación de 48 caracteres en un lugar seguro y separado.
+   La necesitarás para recuperar el acceso si olvidas la contraseña. Si pierdes
+   ambas, no hay una clave maestra. La clave no sustituye a un respaldo.
+4. Comprueba períodos, montos y grupos después de restaurar. La carpeta antigua
+   %LOCALAPPDATA%\ConciliaPersonal no se importa automáticamente.
+
+CONCILIAR
+Selecciona Nueva conciliación, escribe cuenta y período, ajusta la tolerancia
+de 0 a 31 días y carga ambos lados. Para probar usa Mayor.csv y Banco.csv
+incluidos con el programa. Con 1 día deben aparecer 3 grupos y 2 pendientes.
+Admite CSV, TSV y TXT con separador punto y coma, coma, tabulador o barra
+vertical, XLS, XLSX, XLSM y extractos OFX/QFX con STMTTRN en pesos chilenos.
+Trabaja con montos CLP enteros. Para fechas de texto usa DD/MM/AAAA o
+AAAA-MM-DD. Se omiten saldos iniciales, encabezados y totales reconocidos. Evita fórmulas,
+filas de cero o pies de página. No admite PDF como entrada.
+Con Ctrl puedes seleccionar varias cartolas con encabezados idénticos. Usa la
+misma cuenta, posición de hoja y fila de títulos. No solapes períodos. Revisa
+la vista previa y el mapeo de columnas del primer archivo. La autodetección
+busca títulos en las primeras 1000 filas. Usa monto firmado o entradas y salidas
+positivas por separado. En el mayor Debe suma y Haber resta. En el banco Abono
+suma y Cargo resta. Los datos de origen no se modifican.
+
+El motor primero compara folio o referencia no vacíos, con igual importe y
+signo, hasta 10 días. Después aplica la tolerancia elegida a los importes
+iguales. Prioriza documento, palabras comunes y finalmente el orden de fila.
+Los empates pueden quedar vinculados incluso sin evidencia documental.
+Al final, entre 2 y 5 registros pueden sumar exactamente uno del otro origen,
+con el mismo signo y hasta 2 días de diferencia frente al objetivo.
+Siempre comprueba los grupos. Doble clic muestra detalles. En Pendientes
+selecciona una o más filas de cada lado con Ctrl o Mayús y usa Vincular selección.
+Los totales deben coincidir. La opción manual omite fechas e identificadores.
+Las propuestas de asientos de los pendientes del banco requieren verificación.
+No se envían asientos al ERP. El resumen compara movimientos netos, no saldos.
+La aplicación conserva el historial en memoria mientras la sesión está abierta.
+Para archivos masivos prefiere CSV y suficiente RAM. No hay capacidad infinita.
+
+SEGURIDAD Y EXPORTACIÓN
+• El acceso se bloquea cinco minutos tras cinco credenciales incorrectas.
+  Es un bloqueo local, no protege de ataques a una copia fuera de la aplicación.
+  El cierre de sesión por inactividad es de 10 minutos fuera de tareas en curso.
+  Bloquea Windows si te alejas del equipo.
+• Seguridad y borrado incluye cambio de contraseña, actividad en UTC y borrado.
+  Cada cambio de contraseña o recuperación genera una clave de emergencia nueva.
+  El registro cifrado de actividad recoge las operaciones guardadas, sin
+  contraseñas. No es un registro de auditoría externo o inmutable.
+• Se conservan hasta tres copias locales en Datos\Backups por perfil. Cuando
+  cambias la contraseña o borras una conciliación se retiran las copias automáticas
+  anteriores del perfil. Respaldar crea una copia manual que debes proteger aparte.
+  Las copias manuales antiguas conservan la contraseña con que se crearon.
+• Borrar datos permite eliminar una conciliación o todas las de la cuenta con
+  confirmación BORRAR (DELETE en inglés). Se mantienen usuario y registro de
+  actividad. No borra originales, exportaciones, copias manuales ni otros perfiles.
+  No constituye una eliminación forense del disco.
+• Exportar ofrece PDF, Word DOCX, Excel XLSX, CSV y JSON. Por defecto se añade
+  la envoltura cifrada .fjreport. Usa una contraseña exclusiva y conserva la
+  extensión completa, por ejemplo .pdf.fjreport. Para abrirlo cierra sesión y
+  usa Abrir informe protegido. La copia descifrada queda sin protección.
+  Un informe sin cifrar no es un respaldo restaurable.
+• El almacenamiento usa AES-256-GCM con claves aleatorias y PBKDF2-SHA256.
+  El cifrado protege archivos en reposo, no sesiones abiertas ni equipos
+  comprometidos. Usa cuenta privada de Windows y cifrado de dispositivo.

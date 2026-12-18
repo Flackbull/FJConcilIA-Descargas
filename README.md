@@ -1,0 +1,16 @@
+# FJConcilIA para Windows x64
+
+[Descargas y manuales](https://flackbull.github.io/FJConcilIA-Descargas/) · [English](https://flackbull.github.io/FJConcilIA-Descargas/en.html)
+
+Compara un libro mayor y cartolas bancarias en pesos chilenos sin conexión. Revisa las diferencias antes de realizar ajustes.
+
+| Edición | Paquetes | Manual |
+|---|---|---|
+| [4.1.2 estable](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v4.1.2) | MSI y ZIP | [Español](Manual-es.txt) · [English](Manual-en.md) |
+| [5.0 Preview 2](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.0.1-preview.2) | EXE, MSI y ZIP | [Español](Preview-es.md) · [English](Preview-en.md) |
+
+Este sitio distribuye binarios y documentación. Los archivos automáticos «Source code» de GitHub contienen únicamente el sitio y sus documentos. Los paquetes de la aplicación incluyen sus avisos de licencia.
+
+Los binarios carecen de firma Authenticode. Verifica SHA-256 y mantén las protecciones de Windows activas. Prueba la versión preliminar con datos ficticios y guarda un respaldo antes de actualizar.
+
+[Seguridad y privacidad](SECURITY.md)
