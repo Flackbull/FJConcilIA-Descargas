@@ -7,7 +7,7 @@ Compara un libro mayor y cartolas bancarias en pesos chilenos sin conexión. Rev
 | Edición | Paquetes | Manual |
 |---|---|---|
 | [4.1.2 estable](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v4.1.2) | MSI y ZIP | [Español](Manual-es.txt) · [English](Manual-en.md) |
-| [5.0 Preview 4](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.0.3-preview.4) | EXE, MSI y ZIP | [Español](Preview-es.md) · [English](Preview-en.md) |
+| [5.0 Preview 5](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v5.0.4-preview.5) | EXE, MSI y ZIP | [Español](Preview-es.md) · [English](Preview-en.md) |
 
 Este sitio distribuye binarios y documentación. Los archivos automáticos «Source code» de GitHub contienen únicamente el sitio y sus documentos. Los paquetes de la aplicación incluyen sus avisos de licencia.
 

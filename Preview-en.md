@@ -1,6 +1,6 @@
-# FJConcilIA 5.0 Preview 4 · Windows x64
+# FJConcilIA 5.0 Preview 5 · Windows x64
 
-1. Back up before updating. Use sample data. Internal version 5.0.3 upgrades earlier previews and can coexist with 4.1.2.
+1. Back up before updating. Use sample data. Internal version 5.0.4 upgrades earlier previews and can coexist with 4.1.2.
 2. Choose one package from [Downloads](https://flackbull.github.io/FJConcilIA-Descargas/en.html). Verify SHA-256. Packages are unsigned. Keep Windows protections enabled if execution is blocked.
 3. Select English or Spanish in the EXE or MSI. For portable use, extract the whole ZIP into a new private folder and open FJConcilIA.exe.
 4. Create a local user and select your company, account and period. Import the ledger and bank statements in CLP. Check dates, columns and signs before matching.
@@ -10,11 +10,11 @@
 
 [Security and privacy](SECURITY.md)
 
-## Importing in Preview 4
+## Importing in Preview 5
 
-Excel and CSV imports now skip opening balances, totals and summaries in Spanish before checking dates and amounts. This includes SALDO ANTERIOR ACUMULADO on row 6. Rows without a date and with empty or zero amounts are skipped as well.
+Excel and CSV imports retain payments such as PAGO TOTAL FACTURA and Abono saldo anterior. Summary labels such as TOTAL GENERAL and SALDO ANTERIOR ACUMULADO are still excluded.
 
-**Before reconciling**, compare transaction counts and amounts against the originals. Summary labels anywhere in a description can exclude real payments such as PAGO TOTAL FACTURA. If this happens, clarify the description in a copy without the reserved word and keep the original.
+**If you used Preview 4**, back up your data and import the original files again in a new reconciliation. Updating does not automatically recover previously skipped rows. Check transaction counts and amounts against both originals before approving adjustments.
 
 ## Session and settings
 
