@@ -23,4 +23,5 @@ Export PDF, Word, Excel, CSV or JSON. Password-protected reports use .fjreport. 
 
 Back up saves an encrypted .fj4 file. Restore as a new user using the original backup password. Earlier .caja backups are supported. Verify totals after migration. The application keeps up to three automatic local copies in Datos\Backups. Changing credentials or deleting a reconciliation retires previous automatic copies for that user. Separate manual backups keep their original credentials.
 
-Security & deletion lets you rotate credentials, view activity or remove a reconciliation or history. Type DELETE to confirm. The user, activity log, original input files and independent copies remain. This is not forensic disk erasure. See [Privacy](../PRIVACY.md).
+Security & deletion lets you rotate credentials, view activity or remove a reconciliation or history. Type DELETE to confirm. The user, activity log, original input files and independent copies remain. This is not forensic disk erasure. See [Privacy](SECURITY.md).
+

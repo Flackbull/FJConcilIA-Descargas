@@ -1,0 +1,11 @@
+# FJConcilIA 5.0 Preview 2 · Windows x64
+
+1. Back up before updating. Use sample data. Internal version 5.0.1 upgrades Preview 1 and can coexist with 4.1.2.
+2. Choose one package from [Downloads](https://flackbull.github.io/FJConcilIA-Descargas/en.html). Verify SHA-256. Packages are unsigned. Keep Windows protections enabled if execution is blocked.
+3. Select English or Spanish in the EXE or MSI. For portable use, extract the whole ZIP into a new private folder and open FJConcilIA.exe.
+4. Create a local user and select your company, account and period. Import the ledger and bank statements in CLP. Check dates, columns and signs before matching.
+5. Set the date tolerance. Matching documents can be paired up to ten days apart. Duplicates are ranked by similarity with row order breaking ties. Groups of two to five entries are checked in both directions within two days.
+6. Check matches, especially ties, pending items and draft accounts before booking adjustments. Export your report and make a separate backup. Reports cannot restore profiles.
+7. Close the app and uninstall via Windows Settings → Apps. The installed profile is retained. For portable use, back up Datos before removing the folder.
+
+[Security and privacy](SECURITY.md)
