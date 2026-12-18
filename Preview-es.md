@@ -1,6 +1,6 @@
-# FJConcilIA 5.2 RC1 · Windows x64
+# FJConcilIA 5.2 RC2 · Windows x64
 
-1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.2.0 actualiza las vistas previas anteriores y convive con 4.1.2.
+1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.2.1 actualiza las vistas previas anteriores y convive con 4.1.2.
 2. Descarga un solo paquete desde [Descargas](https://flackbull.github.io/FJConcilIA-Descargas/). Verifica su SHA-256. Los paquetes no tienen firma digital. Si Windows bloquea la ejecución, mantén las protecciones.
 3. Elige español o inglés en el EXE o MSI. Para uso portátil, extrae todo el ZIP en una carpeta privada nueva y abre FJConcilIA.exe.
 4. Crea un usuario local y selecciona empresa, cuenta y período. Importa el Mayor y las cartolas del Banco en CLP. Comprueba fechas, columnas y signos antes de conciliar.
@@ -10,6 +10,17 @@
 
 [Seguridad y privacidad](SECURITY.md)
 
+## Identificación bancaria y contable
+
+En **Nueva conciliación** o **Editar**, elige una empresa del historial o escribe su nombre. Selecciona la cuenta frecuente si hay varias. Completa el banco, tipo y número de cuenta. El RUT es opcional y se comprueba su dígito verificador. Elige la cuenta del plan o escribe juntos el código y nombre ERP. La moneda es CLP. Cada período mantiene sus datos. Las conciliaciones anteriores conservan la referencia histórica. Para añadir la nueva información, edita el período sin reemplazar los movimientos ni cambiar la tolerancia.
+
+## Informe ejecutivo
+
+1. Selecciona **Exportar Informe Ejecutivo (Excel / PDF)** y elige el formato. Excel contiene el resumen con fórmulas y el detalle filtrable. PDF se genera sin tener Excel instalado. Ambos incluyen todos los movimientos en español y separan visualmente el monto del asiento.
+2. Revisa los tres anexos y la diferencia A − B. Se usan movimientos netos sin saldo inicial. El porcentaje incluye movimientos individuales de ambos orígenes en grupos automáticos o manuales. Una diferencia cero puede coexistir con partidas pendientes.
+3. El número bancario queda oculto salvo los últimos cuatro dígitos de números largos. Para incluirlo completo, desactiva la opción en el período antes de exportar. Revisa por separado las glosas y demás textos libres, que podrían contener información sensible.
+4. Activa la protección para crear un archivo .fjreport. Para obtener los archivos abiertos confirma la exportación sin cifrar. **Exportar** conserva el CSV técnico y los demás formatos.
+
 ## Primer uso de 5.2
 
 1. Selecciona **Crear usuario**, escribe el nombre y repite la contraseña. Conserva la clave de recuperación en un lugar seguro. Tras el aviso de creación, vuelve a **Iniciar sesión**.
@@ -18,7 +29,7 @@
 4. Prefiere Debe/Haber o Abonos/Cargos cuando estén ambas columnas. En Haber y Cargos, 450.000 y (450.000) son salidas. En Monto ($), 890.000- equivale a −890.000 y $ 1.250.000 a un abono. Se admite ,00. Corrige en el origen las fracciones de peso que se indiquen en pantalla. El programa no redondea.
 5. A más de dos días, el cruce individual por monto exige documento, RUT o palabra significativa coincidente. Revisa las coincidencias antes de aprobar ajustes, especialmente cuando varios clientes comparten nombres similares.
 
-## Controles de auditoría en 5.2 RC1
+## Controles de auditoría en 5.2 RC2
 
 - Al detectar columnas, el importador prioriza Folio, Docto. o Documento y reconoce Referencia u Operación. Solo usa Comprobante si no existe ninguno de esos identificadores. Verifica la selección antes de importar.
 - Para agrupar de dos a cinco movimientos, cada parte debe estar a un máximo de dos días del movimiento objetivo y compartir al menos una palabra significativa con su glosa. La suma debe ser exacta y los signos deben coincidir. La tolerancia general de ±15 días no amplía este límite. Las palabras genéricas o las cifras por sí solas no bastan.
