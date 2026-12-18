@@ -1,6 +1,6 @@
-# FJConcilIA 5.1 RC1 · Windows x64
+# FJConcilIA 5.2 RC1 · Windows x64
 
-1. Back up before updating. Use sample data. Internal version 5.1.0 upgrades earlier previews and can coexist with 4.1.2.
+1. Back up before updating. Use sample data. Internal version 5.2.0 upgrades earlier previews and can coexist with 4.1.2.
 2. Choose one package from [Downloads](https://flackbull.github.io/FJConcilIA-Descargas/en.html). Verify SHA-256. Packages are unsigned. Keep Windows protections enabled if execution is blocked.
 3. Select English or Spanish in the EXE or MSI. For portable use, extract the whole ZIP into a new private folder and open FJConcilIA.exe.
 4. Create a local user and select your company, account and period. Import the ledger and bank statements in CLP. Check dates, columns and signs before matching.
@@ -10,7 +10,15 @@
 
 [Security and privacy](SECURITY.md)
 
-## Audit checks in 5.1 RC1
+## Getting started with 5.2
+
+1. Select **Create account**, enter a name and confirm the password. Keep the recovery code safe. After confirmation, **Sign in**.
+2. Drag the divider and use **A−** or **A+** on each panel. Under **Settings**, disable **Show help on hover** if desired. Manage the 291 default accounts there. Back up and review pending entries before editing or deleting accounts.
+3. Import UTF-8 or Windows-1252 CSV with semicolons or commas. Quote decimal values in comma-delimited files. Excel also recognises **Detalle Transacción**. Timestamps such as 01-03-2027 09:15:00 and 2027-03-01T14:20:00 retain the date only.
+4. Complete debit and credit columns take priority. Both 450.000 and (450.000) are outflows in Haber or Cargos. In Monto ($), 890.000- is negative and $ 1.250.000 is positive. Whole CLP amounts can end in ,00. Correct fractional pesos at the source. They are never silently rounded.
+5. Individual matches more than two days apart require a matching document, RUT or significant keyword. Check similar customer names before posting adjustments.
+
+## Audit checks in 5.2 RC1
 
 - Column detection prioritizes Folio, Docto. or Documento and recognizes Referencia or Operación. Comprobante is only used when none of those identifiers are present. Check the selected fields before importing.
 - For groups of two to five entries, each part must be within two days of the target and share at least one meaningful word with its description. Amounts must sum exactly and have the same sign. A global tolerance of ±15 days does not extend this limit. Generic words or numbers alone are insufficient.
