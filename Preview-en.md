@@ -1,6 +1,6 @@
-# FJConcilIA 5.0 Preview 5 · Windows x64
+# FJConcilIA 5.0 Preview 6 · Windows x64
 
-1. Back up before updating. Use sample data. Internal version 5.0.4 upgrades earlier previews and can coexist with 4.1.2.
+1. Back up before updating. Use sample data. Internal version 5.0.5 upgrades earlier previews and can coexist with 4.1.2.
 2. Choose one package from [Downloads](https://flackbull.github.io/FJConcilIA-Descargas/en.html). Verify SHA-256. Packages are unsigned. Keep Windows protections enabled if execution is blocked.
 3. Select English or Spanish in the EXE or MSI. For portable use, extract the whole ZIP into a new private folder and open FJConcilIA.exe.
 4. Create a local user and select your company, account and period. Import the ledger and bank statements in CLP. Check dates, columns and signs before matching.
@@ -10,7 +10,13 @@
 
 [Security and privacy](SECURITY.md)
 
-## Importing in Preview 5
+## Importing in Preview 6
+
+Excel and CSV imports now map “Descripción Movimiento” to the description field. Header comparisons tolerate differences in accents, spacing and capitalization across statements with the same column order. Transaction text retains accents and ñ.
+
+If an earlier import left descriptions blank, back up your account and import the originals into a new reconciliation. Check the bank descriptions before matching. Updating the app does not fill in previously saved rows.
+
+### Balances and totals
 
 Excel and CSV imports retain payments such as PAGO TOTAL FACTURA and Abono saldo anterior. Summary labels such as TOTAL GENERAL and SALDO ANTERIOR ACUMULADO are still excluded.
 

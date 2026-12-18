@@ -1,6 +1,6 @@
-# FJConcilIA 5.0 Preview 5 · Windows x64
+# FJConcilIA 5.0 Preview 6 · Windows x64
 
-1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.0.4 actualiza las vistas previas anteriores y convive con 4.1.2.
+1. Guarda una copia de seguridad antes de actualizar. Usa datos ficticios. La versión interna 5.0.5 actualiza las vistas previas anteriores y convive con 4.1.2.
 2. Descarga un solo paquete desde [Descargas](https://flackbull.github.io/FJConcilIA-Descargas/). Verifica su SHA-256. Los paquetes no tienen firma digital. Si Windows bloquea la ejecución, mantén las protecciones.
 3. Elige español o inglés en el EXE o MSI. Para uso portátil, extrae todo el ZIP en una carpeta privada nueva y abre FJConcilIA.exe.
 4. Crea un usuario local y selecciona empresa, cuenta y período. Importa el Mayor y las cartolas del Banco en CLP. Comprueba fechas, columnas y signos antes de conciliar.
@@ -10,7 +10,13 @@
 
 [Seguridad y privacidad](SECURITY.md)
 
-## Importación en Preview 5
+## Importación en Preview 6
+
+El importador asigna «Descripción Movimiento» a **Glosa** en Excel y CSV. Reconoce variantes con o sin tildes, espacios y mayúsculas al comparar encabezados de varias cartolas con el mismo orden de columnas. Conserva el texto original de los movimientos, incluidos acentos y ñ.
+
+Si una importación anterior dejó glosas vacías, respalda la cuenta e importa los originales en una conciliación nueva. Comprueba la columna Glosa del Banco antes de conciliar. Actualizar la aplicación no rellena los registros guardados.
+
+### Saldos y totales
 
 Al importar Excel y CSV se conservan movimientos como «PAGO TOTAL FACTURA» y «Abono saldo anterior». Las etiquetas de resumen como «TOTAL GENERAL» y «SALDO ANTERIOR ACUMULADO» siguen fuera de la conciliación.
 
