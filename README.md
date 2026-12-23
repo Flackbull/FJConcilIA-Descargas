@@ -2,11 +2,12 @@
 
 [Descargas y manuales](https://flackbull.github.io/FJConcilIA-Descargas/) · [English](https://flackbull.github.io/FJConcilIA-Descargas/en.html)
 
-Compara un libro mayor y cartolas bancarias sin conexión (CLP, USD y EUR en 6.1.1). Revisa las diferencias antes de realizar ajustes.
+Compara un libro mayor y cartolas bancarias sin conexión (CLP, USD y EUR en 6.1.2). Revisa las diferencias antes de realizar ajustes.
 
 | Edición | Paquetes | Manual |
 |---|---|---|
-| [6.1.1 estable](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v6.1.1) | EXE, MSI y ZIP | [Español](Manual-6.1.1-es.md) · [English](Manual-6.1.1-en.md) |
+| [6.1.2 estable](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v6.1.2) | EXE, MSI y ZIP | [Español](Manual-6.1.2-es.md) · [English](Manual-6.1.2-en.md) |
+| [6.1.1 anterior](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v6.1.1) | EXE, MSI y ZIP | [Español](Manual-6.1.1-es.md) · [English](Manual-6.1.1-en.md) |
 | [6.1.0 anterior](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v6.1.0) | EXE, MSI y ZIP | [Español](Manual-6.1.0-es.md) · [English](Manual-6.1.0-en.md) |
 | [6.0.1 anterior](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v6.0.1) | EXE, MSI y ZIP | [Español](Manual-6.0.1-es.md) · [English](Manual-6.0.1-en.md) |
 | [6.0 anterior](https://github.com/Flackbull/FJConcilIA-Descargas/releases/tag/v6.0.0) | EXE, MSI y ZIP | [Español](Manual-6.0-es.md) · [English](Manual-6.0-en.md) |
